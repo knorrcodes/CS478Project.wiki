@@ -1,5 +1,7 @@
 ## 2019-08-30
 
+Attendance: All
+
 - Decided on Point of Sale system
 - Focus on a restaurant styled system
 - A few feature ideas:
