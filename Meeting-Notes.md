@@ -1,3 +1,19 @@
+## 2019-09-06
+
+Attendance: Alex, Lee
+
+- Discussed project proposal
+  - We'll need a written proposal and a very short (3-4 mins) presentation
+  - All artifacts are due 2019-09-13
+- Need to determine:
+  - (language) Web tech, person with strong language skills, fallback to .NET Core C#
+  - (general architecture) Backend server, frontend static server
+  - Feasibility analysis (brief)
+    - Basic functionality shouldn’t take too long
+  - Risks
+    - Small windows to meet and plan
+  - Qualifications for why we can do project
+
 ## 2019-08-30
 
 Attendance: All
