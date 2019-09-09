@@ -1,3 +1,21 @@
+## 2019-09-09
+
+Attendance: Everyone
+
+- Discussed project proposal
+- Decided on architecture and languages
+  - Standard client/server application
+  - Web frontend for client written in Vue with TypeScript
+  - API server written in Go running in Docker on Linux
+- Discussed usage of Docker during development and production
+  - Docker can be used during development for test instances
+- Decided to meet tomorrow (2019-09-10) @ 4:30p to discuss proposal presentation in depth and work on slides
+  - Risks
+  - Feasibility
+  - Features
+    - Point of sale with FoH server, admin/reporting, and customer interfaces
+    - Web-based (hardware independent)
+
 ## 2019-09-06
 
 Attendance: Alex, Lee
