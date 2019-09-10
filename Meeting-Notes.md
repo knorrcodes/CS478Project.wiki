@@ -1,3 +1,12 @@
+## 2019-09-10
+
+Attendance: Lee, Josh, Alex
+
+- Created project proposal slideshow
+- Discussed presentation roles
+- Action items:
+  - Alex and Lee will fill out Project Proposal page on the Wiki
+
 ## 2019-09-09
 
 Attendance: Everyone
