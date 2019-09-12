@@ -1,7 +1,8 @@
 # Point of Sale
-
+Our system is a software used to facilitate transactions. This application will be focusing in on a restaurant environment. So, in this case, the transactions will be revolving around food, drinks, and other possible items sold at a restaurant. 
 # Features
-
+What is special about this point of sale system is that it will be hardware independent. Most companies use a hardware-dependent system, such as Applebee's, Logan's Roadhouse, and Red Robbins to name a few. To be hardware independent the system will web-based to allow any device with an internet connection to be used for this application. Another feature our application will have is that it comes with 3 user interfaces. They will be a customer interface, server interface, and manager interface. The customer interface will be for ordering and paying for food and other available items. The server interface will be used for daily business hour usage like controlling if tables have a code to use or not. Finally, the management interface will be for the end of day reports where they can see how much they sold or how much product was moved each day. 
 # Technologies
 
 # Feasibility
+This project is very feasible. This is because the base application is creatable in a month or less time span, most of the time consumed on this project would be more personalized touches and security. Another qualification our team has for this project to be feasible is that we have been customers and one member is a server which allows us to understand what both consumers want and to be able to balance between the two. Finally, this project is feasible because it will require minimal support once it is deployed. Since it is deployed through docker as explained in Technologies, the application will only be sent out as a working version and changes would be complete new deployments. 
