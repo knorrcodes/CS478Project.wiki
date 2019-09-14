@@ -1,3 +1,13 @@
+## 2019-09-14
+
+Attendance: Everyone
+
+- Started frontend Vue project
+- Discussed data transport between front, backend
+  - REST
+  - GraphQL?
+- Determined data model (in docs folder)
+
 ## 2019-09-10
 
 Attendance: Lee, Josh, Alex
@@ -43,7 +53,7 @@ Attendance: Alex, Lee
 
 ## 2019-08-30
 
-Attendance: All
+Attendance: Everyone
 
 - Decided on Point of Sale system
 - Focus on a restaurant styled system
