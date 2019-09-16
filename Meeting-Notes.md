@@ -1,3 +1,10 @@
+## 2019-09-16
+
+Attendance: Everyone
+
+- Discussed logo
+- Discussed interface design
+
 ## 2019-09-14
 
 Attendance: Everyone
