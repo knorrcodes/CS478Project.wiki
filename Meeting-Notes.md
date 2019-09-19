@@ -1,3 +1,13 @@
+## 2019-09-18
+
+Attendance: Everyone
+
+- Discussed repository management
+  - Using [git flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+  - User stories as [projects](https://github.com/knorrcodes/CS478Project/projects)
+  - [Issues](https://github.com/knorrcodes/CS478Project/issues) between sub-teams
+- Worked through problem with Vue components
+
 ## 2019-09-16
 
 Attendance: Everyone
