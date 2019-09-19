@@ -1,0 +1,1 @@
+User stories are tracked using [GitHub Projects](https://github.com/knorrcodes/CS478Project/projects). There you can see opened and completed stories and current progress.
