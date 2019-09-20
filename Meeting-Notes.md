@@ -1,3 +1,13 @@
+## 2019-09-20
+
+Attendance: Everyone
+
+- Discussed user stories
+- Discussed database options
+  - Postgres
+  - MariaDB
+  - Mongo
+
 ## 2019-09-18
 
 Attendance: Everyone
