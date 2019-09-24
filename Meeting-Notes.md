@@ -1,3 +1,9 @@
+## 2019-09-23
+
+Attendance: Daren, Josh, Alex
+
+- Discussed frontend design/layout
+
 ## 2019-09-20
 
 Attendance: Everyone
