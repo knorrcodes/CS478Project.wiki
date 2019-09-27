@@ -1,8 +1,13 @@
 ## 2019-09-23
 
-Attendance: Daren, Josh, Alex
+Attendance: Darrin, Josh, Alex
 
 - Discussed frontend design/layout
+
+Attendance Darrin, Josh
+
+- Create API Module
+- Get Josh up to date on progress
 
 ## 2019-09-20
 
