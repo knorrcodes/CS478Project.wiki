@@ -1,10 +1,18 @@
+## 2019-09-27
+
+Attendance: Everyone
+
+- Discussed and agreed on GraphQL as transport protocol
+- Discussed user stories
+- Alex and Lee will meet before next Monday to work on API server
+
 ## 2019-09-23
 
 Attendance: Darrin, Josh, Alex
 
 - Discussed frontend design/layout
 
-Attendance Darrin, Josh
+Attendance: Darrin, Josh
 
 - Create API Module
 - Get Josh up to date on progress
