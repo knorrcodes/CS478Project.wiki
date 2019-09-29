@@ -4,4 +4,4 @@
 
 ## Code Design
 ![Code Overview Diagram]
-(https://github.com/knorrcodes/CS478Project/blob/develop/docs/CodeDesign.svg)
+(https://raw.githubusercontent.com/knorrcodes/CS478Project/develop/docs/CodeDesign.svg)
