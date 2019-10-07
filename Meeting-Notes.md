@@ -1,3 +1,10 @@
+## 2019-10-02
+
+Attendance: Everyone
+
+- Worked out issues building api server
+- Discussed questions or struggles moving forward
+
 ## 2019-09-27
 
 Attendance: Everyone
