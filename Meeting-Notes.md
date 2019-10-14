@@ -1,3 +1,11 @@
+## 2019-10-14
+
+Attendance: Everyone
+
+- Potentially cut phase 1 release to master on Friday
+- Backend is almost done for initial implementation
+- Frontend is still underway, will be done by end of week
+
 ## 2019-10-02
 
 Attendance: Everyone
