@@ -1,3 +1,10 @@
+## 2019-10-16
+
+Attendance: Everyone
+
+- Alex is almost done with Payment model and GraphQL query
+- Lee and Darrin will meet to tie up frontend phase 1
+
 ## 2019-10-14
 
 Attendance: Everyone
