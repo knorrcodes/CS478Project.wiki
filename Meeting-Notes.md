@@ -1,3 +1,10 @@
+## 2019-10-18
+
+Attendance: Everyone
+
+- Alex finished payment, backend initial implementation is complete
+- Plan to have phase 1 release finished by tonight
+
 ## 2019-10-16
 
 Attendance: Everyone
