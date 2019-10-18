@@ -4,6 +4,9 @@ Attendance: Everyone
 
 - Alex finished payment, backend initial implementation is complete
 - Plan to have phase 1 release finished by tonight
+- Discussed phase 1 presentation items
+  - Backend/frontend tech
+  - Demo of existing functionality
 
 ## 2019-10-16
 
