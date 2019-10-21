@@ -1,3 +1,10 @@
+## 2019-10-21
+
+Attendance: Everyone
+
+- Showed off phase 1 to team
+- Discussed phase 1 demo points
+
 ## 2019-10-18
 
 Attendance: Everyone
