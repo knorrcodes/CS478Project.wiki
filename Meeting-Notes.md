@@ -1,3 +1,10 @@
+## 2019-10-28
+
+Attendance: Lee, Darrin, Alex
+
+- Discussed breakup of remaining work, manager, customer, and server portal
+- Backend devs will be reallocated to frontend work and make server changes as they arise
+
 ## 2019-10-21
 
 Attendance: Everyone
