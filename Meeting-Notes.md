@@ -1,3 +1,10 @@
+## 2019-10-30
+Attendance: Darrin, Alex
+
+- Added License to project
+- Further discussed individual UI of remaining work
+- Discussed color options for project
+
 ## 2019-10-28
 
 Attendance: Lee, Darrin, Alex
