@@ -1,4 +1,12 @@
+## 2019-11-01
+
+Attendance: Everyone
+
+- Frontend design and abstraction
+- Updates with Han
+
 ## 2019-10-30
+
 Attendance: Darrin, Alex
 
 - Added License to project
