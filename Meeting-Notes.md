@@ -1,3 +1,12 @@
+## 2019-11-06
+
+Attendance: Everyone
+
+- Last major feature for server UI is payments and customer code generation
+- Darrin and Josh will work on customer UI
+- Alex and Lee will work on manager UI
+- Updated Projects with remaining tasks
+
 ## 2019-11-01
 
 Attendance: Everyone
