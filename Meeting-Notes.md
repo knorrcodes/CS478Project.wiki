@@ -1,3 +1,10 @@
+## 2019-11-08
+
+Attendance: Everyone
+
+- Decided to not make manager UI a separate application, will be extra functionality on server UI
+- Alex and Lee will finished server UI and make API changes for customer codes
+
 ## 2019-11-06
 
 Attendance: Everyone
