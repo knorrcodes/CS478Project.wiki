@@ -1,3 +1,8 @@
+## 2019-11-11
+
+- Demoed new features to group
+- Darrin and Josh are still working on customer interface
+
 ## 2019-11-08
 
 Attendance: Everyone
