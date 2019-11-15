@@ -1,4 +1,12 @@
+## 2019-11-13
+
+Attendance: Everyone
+
+- Worked through issues with customer UI authentication and order lookup
+
 ## 2019-11-11
+
+Attendance: Everyone
 
 - Demoed new features to group
 - Darrin and Josh are still working on customer interface
