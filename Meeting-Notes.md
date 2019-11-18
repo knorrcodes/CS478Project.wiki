@@ -1,3 +1,10 @@
+## 2019-11-15
+
+Attendance: Everyone
+
+- Demoed CI through GitHub Actions
+- Discussed Phase 2 presentation
+
 ## 2019-11-13
 
 Attendance: Everyone
