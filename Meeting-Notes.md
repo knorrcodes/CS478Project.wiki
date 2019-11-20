@@ -1,3 +1,9 @@
+## 2019-11-17
+
+Attendance: Everyone
+
+- Discussed phase 2 presentation
+
 ## 2019-11-15
 
 Attendance: Everyone
